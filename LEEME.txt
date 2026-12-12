@@ -1,0 +1,99 @@
+===================================================================
+SUMMON NIGHT: SWORDCRAFT STORY (GBA) - TRADUCCIÓN AL ESPAÑOL (v1.0)
+Grupo: Jaliten_Pixel (Jaliten_Pixel Traducciones)
+===================================================================
+
+1. QUÉ CONTIENE ESTE PAQUETE
+----------------------------
+- Summon Night - Swordcraft Story (ES) v1.0.ips (parche de traducción)
+- LEEME.txt (este archivo)
+
+Este paquete NO incluye ninguna ROM. Necesitas tu propia copia legal
+de la ROM original estadounidense.
+
+
+2. DATOS DE LA ROM Y VERIFICACIÓN
+---------------------------------
+Juego:              Summon Night - Swordcraft Story (USA) [GBA]
+Tamaño original:    8.388.608 bytes (8 MB)
+CRC32 original:     3EA860C2
+
+Tamaño parcheada:   16.777.216 bytes (16 MB)
+CRC32 parcheada:    3BE13D6A
+
+Nota: el parche expande automáticamente la ROM de 8 MB a 16 MB para
+alojar todos los diálogos y gráficos traducidos sin recortes.
+
+
+3. CÓMO APLICAR EL PARCHE
+-------------------------
+1. Comprueba que tu ROM original tiene CRC32 3EA860C2.
+2. Haz una copia de seguridad de tu ROM original.
+3. Abre un aplicador de parches IPS:
+   - Rom Patcher JS (navegador web / móvil)
+   - Floating IPS (Flips)
+   - Lunar IPS
+4. Selecciona tu ROM original y el archivo:
+   Summon Night - Swordcraft Story (ES) v1.0.ips
+5. Aplica el parche y guarda el archivo resultante.
+6. Comprueba que la ROM resultante ocupa 16 MB y tiene CRC32 3BE13D6A.
+
+
+4. ESTADO Y CONTENIDO TRADUCIDO (v1.0)
+--------------------------------------
+- Todos los diálogos, elecciones, menús, forja, tiendas, armas,
+  materiales, objetos, magias, técnicas, bestiario y avisos traducidos
+  al español de España.
+- Fuente adaptada con tildes, ñ y signos de apertura (¿, ¡).
+- Gráficos y rótulos de pantalla editados (resultados de combate y
+  carteles de llegada: Cabo Vance, Volcán Kagro, Vórtice y Fuerte
+  Mirana).
+- Revisión específica de concordancias de género, glosario unificado y
+  ventanas de confirmación para evitar cortes de texto.
+- Nombres propios conservados en su forma original.
+
+Se ha dedicado bastante más trabajo de revisión, pulido y edición
+gráfica que en nuestra traducción anterior (Car Battler Joe) para
+ofrecer un resultado lo más cuidado posible.
+
+
+5. PRUEBAS REALIZADAS Y NOTA SOBRE EL GÉNERO
+--------------------------------------------
+- Partida completa de principio a fin (~12 horas) jugada con Cleru (el
+  protagonista chico) en una Anbernic RG40XXH con muOS y mGBA.
+- Núcleo gpSP: comprobado que arranca y funciona bien al inicio.
+- Game Boy Advance Micro y Game Boy Advance SP + EZ-Flash Omega: comprobado en hardware real que arranca y funciona bien al inicio.
+
+Nota importante si juegas con Pratty (la protagonista chica):
+El juego original en inglés comparte casi todos los cuadros de diálogo
+entre Cleru y Pratty (salvo algunas escenas concretas que sí tienen rama
+propia), ya que el inglés no marca género en la mayoría de adjetivos. Se
+ha hecho una revisión exhaustiva del guion completo para dejar esos
+diálogos compartidos en tono neutro y natural, aunque no se ha jugado
+una partida completa con Pratty; si al jugar con ella ves algún
+masculino suelto que se haya colado, avísanos en GitHub para pulirlo.
+
+
+6. PARTIDAS GUARDADAS
+---------------------
+Las partidas guardadas normales (.sav / .srm) son compatibles.
+Si actualizas desde la ROM inglesa o una versión anterior, carga siempre
+desde el sistema de guardado normal del juego y NO desde estados
+guardados (savestates), ya que estos cargan textos antiguos en memoria.
+
+
+7. USO DE IA
+------------
+La traducción y las herramientas de inserción se han realizado con apoyo
+de inteligencia artificial, pero todo el proyecto ha sido revisado,
+corregido y probado en consola de principio a fin por una persona.
+
+
+8. CONTACTO Y AVISO
+-------------------
+Si encuentras algún error o errata, puedes reportarlo en el repositorio
+de GitHub de Jaliten_Pixel indicando el momento del juego y una captura.
+
+Proyecto sin ánimo de lucro hecho por aficionados, sin relación alguna
+con Flight-Plan, Banpresto ni Atlus. No distribuyas la ROM parcheada:
+comparte únicamente el parche.

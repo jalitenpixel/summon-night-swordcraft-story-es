@@ -1,11 +1,11 @@
 ===================================================================
-SUMMON NIGHT: SWORDCRAFT STORY (GBA) - TRADUCCIÓN AL ESPAÑOL (v1.0)
+SUMMON NIGHT: SWORDCRAFT STORY (GBA) - TRADUCCIÓN AL ESPAÑOL (v1.1)
 Grupo: Jaliten_Pixel (Jaliten_Pixel Traducciones)
 ===================================================================
 
 1. QUÉ CONTIENE ESTE PAQUETE
 ----------------------------
-- Summon Night - Swordcraft Story (ES) v1.0.ips (parche de traducción)
+- Summon Night - Swordcraft Story (ES) v1.1.ips (parche de traducción)
 - LEEME.txt (este archivo)
 
 Este paquete NO incluye ninguna ROM. Necesitas tu propia copia legal
@@ -19,7 +19,7 @@ Tamaño original:    8.388.608 bytes (8 MB)
 CRC32 original:     3EA860C2
 
 Tamaño parcheada:   16.777.216 bytes (16 MB)
-CRC32 parcheada:    3BE13D6A
+CRC32 parcheada:    EFB75E51
 
 Nota: el parche expande automáticamente la ROM de 8 MB a 16 MB para
 alojar todos los diálogos y gráficos traducidos sin recortes.
@@ -34,13 +34,25 @@ alojar todos los diálogos y gráficos traducidos sin recortes.
    - Floating IPS (Flips)
    - Lunar IPS
 4. Selecciona tu ROM original y el archivo:
-   Summon Night - Swordcraft Story (ES) v1.0.ips
+   Summon Night - Swordcraft Story (ES) v1.1.ips
 5. Aplica el parche y guarda el archivo resultante.
-6. Comprueba que la ROM resultante ocupa 16 MB y tiene CRC32 3BE13D6A.
+6. Comprueba que la ROM resultante ocupa 16 MB y tiene CRC32 EFB75E51.
 
 
-4. ESTADO Y CONTENIDO TRADUCIDO (v1.0)
---------------------------------------
+4. NOVEDADES DE LA VERSIÓN 1.1
+------------------------------
+- Reajuste automático de 355 cajas de diálogo con nombres variables
+  (protagonista, Bestia Guardiana y apodos) para evitar cualquier
+  desbordamiento al elegir nombres largos de hasta 12 caracteres
+  (comprobación que faltaba al publicar la v1.0).
+- Corrección preventiva de 2 saltos internos de guion heredados de una
+  versión previa del compilador.
+- Compatible al 100 % con partidas guardadas normales (.sav / .srm)
+  de la v1.0.
+
+
+5. ESTADO Y CONTENIDO TRADUCIDO
+-------------------------------
 - Todos los diálogos, elecciones, menús, forja, tiendas, armas,
   materiales, objetos, magias, técnicas, bestiario y avisos traducidos
   al español de España.
@@ -57,12 +69,13 @@ gráfica que en nuestra traducción anterior (Car Battler Joe) para
 ofrecer un resultado lo más cuidado posible.
 
 
-5. PRUEBAS REALIZADAS Y NOTA SOBRE EL GÉNERO
+6. PRUEBAS REALIZADAS Y NOTA SOBRE EL GÉNERO
 --------------------------------------------
 - Partida completa de principio a fin (~12 horas) jugada con Cleru (el
   protagonista chico) en una Anbernic RG40XXH con muOS y mGBA.
 - Núcleo gpSP: comprobado que arranca y funciona bien al inicio.
-- Game Boy Advance Micro y Game Boy Advance SP + EZ-Flash Omega: comprobado en hardware real que arranca y funciona bien al inicio.
+- Game Boy Advance Micro y Game Boy Advance SP + EZ-Flash Omega:
+  comprobado en hardware real que arranca y funciona bien al inicio.
 
 Nota importante si juegas con Pratty (la protagonista chica):
 El juego original en inglés comparte casi todos los cuadros de diálogo
@@ -74,7 +87,7 @@ una partida completa con Pratty; si al jugar con ella ves algún
 masculino suelto que se haya colado, avísanos en GitHub para pulirlo.
 
 
-6. PARTIDAS GUARDADAS
+7. PARTIDAS GUARDADAS
 ---------------------
 Las partidas guardadas normales (.sav / .srm) son compatibles.
 Si actualizas desde la ROM inglesa o una versión anterior, carga siempre
@@ -82,14 +95,14 @@ desde el sistema de guardado normal del juego y NO desde estados
 guardados (savestates), ya que estos cargan textos antiguos en memoria.
 
 
-7. USO DE IA
+8. USO DE IA
 ------------
 La traducción y las herramientas de inserción se han realizado con apoyo
 de inteligencia artificial, pero todo el proyecto ha sido revisado,
 corregido y probado en consola de principio a fin por una persona.
 
 
-8. CONTACTO Y AVISO
+9. CONTACTO Y AVISO
 -------------------
 Si encuentras algún error o errata, puedes reportarlo en el repositorio
 de GitHub de Jaliten_Pixel indicando el momento del juego y una captura.

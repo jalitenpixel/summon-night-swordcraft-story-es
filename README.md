@@ -37,6 +37,10 @@ Es un proyecto más trabajado y pulido que nuestra traducción anterior (*Car Ba
 
 Traducción y herramientas realizadas con apoyo de inteligencia artificial, pero revisadas, corregidas y probadas jugando en consola de principio a fin por una persona para ofrecer un acabado lo más cuidado posible.
 
+## Segunda entrega: Summon Night: Swordcraft Story 2
+
+¿Quieres continuar con la secuela? [Summon Night: Swordcraft Story 2 en español latino, por GilAsmed](https://github.com/GilAsmed/summon-night-swordcraft-story-2-es). Es una traducción independiente: su parche es para el segundo juego, no para esta primera entrega.
+
 ## Aviso
 
 Proyecto de aficionado, sin ánimo de lucro y sin relación con Flight-Plan, Banpresto ni Atlus. No distribuyas la ROM parcheada: comparte solo el parche.
